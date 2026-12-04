@@ -1,0 +1,119 @@
+{
+  "dataset_rows": 30000,
+  "train_rows": 24000,
+  "test_rows": 6000,
+  "overall_delay_rate": 0.3344,
+  "best_eta_model": "HistGradientBoosting",
+  "best_delay_model": "MLP Neural Net",
+  "eta_benchmarks": [
+    {
+      "model": "HistGradientBoosting",
+      "mae_min": 1.367,
+      "rmse_min": 1.88,
+      "r2": 0.9986,
+      "mape_pct": 2.09,
+      "train_time_sec": 6.54
+    },
+    {
+      "model": "MLP Neural Net",
+      "mae_min": 1.446,
+      "rmse_min": 1.927,
+      "r2": 0.9985,
+      "mape_pct": 2.34,
+      "train_time_sec": 4.94
+    },
+    {
+      "model": "Extra Trees",
+      "mae_min": 1.497,
+      "rmse_min": 2.148,
+      "r2": 0.9982,
+      "mape_pct": 2.22,
+      "train_time_sec": 5.6
+    },
+    {
+      "model": "Random Forest",
+      "mae_min": 1.602,
+      "rmse_min": 2.345,
+      "r2": 0.9978,
+      "mape_pct": 2.36,
+      "train_time_sec": 19.34
+    },
+    {
+      "model": "Ridge Regression",
+      "mae_min": 3.006,
+      "rmse_min": 4.234,
+      "r2": 0.9929,
+      "mape_pct": 4.22,
+      "train_time_sec": 0.27
+    }
+  ],
+  "delay_benchmarks": [
+    {
+      "model": "MLP Neural Net",
+      "roc_auc": 0.9792,
+      "pr_auc": 0.9653,
+      "f1": 0.8816,
+      "precision": 0.9032,
+      "recall": 0.8609,
+      "accuracy": 0.9227,
+      "train_time_sec": 4.09
+    },
+    {
+      "model": "HistGradientBoosting",
+      "roc_auc": 0.9784,
+      "pr_auc": 0.9636,
+      "f1": 0.8861,
+      "precision": 0.896,
+      "recall": 0.8764,
+      "accuracy": 0.9247,
+      "train_time_sec": 2.02
+    },
+    {
+      "model": "Random Forest",
+      "roc_auc": 0.9752,
+      "pr_auc": 0.9572,
+      "f1": 0.8788,
+      "precision": 0.9002,
+      "recall": 0.8584,
+      "accuracy": 0.9208,
+      "train_time_sec": 3.07
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.9718,
+      "pr_auc": 0.9529,
+      "f1": 0.8674,
+      "precision": 0.8776,
+      "recall": 0.8574,
+      "accuracy": 0.9123,
+      "train_time_sec": 0.42
+    }
+  ],
+  "eta_per_mode_test": {
+    "brt": {
+      "mae_min": 1.18,
+      "rmse_min": 1.53,
+      "mean_actual_min": 77.22
+    },
+    "bus": {
+      "mae_min": 1.803,
+      "rmse_min": 2.575,
+      "mean_actual_min": 129.91
+    },
+    "metro": {
+      "mae_min": 1.046,
+      "rmse_min": 1.355,
+      "mean_actual_min": 48.77
+    },
+    "microbus": {
+      "mae_min": 1.521,
+      "rmse_min": 1.983,
+      "mean_actual_min": 92.52
+    },
+    "taxi": {
+      "mae_min": 1.273,
+      "rmse_min": 1.703,
+      "mean_actual_min": 59.96
+    }
+  }
+}
